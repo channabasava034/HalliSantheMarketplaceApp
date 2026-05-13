@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ಹಳ್ಳಿ-ಸಂತೆ</string>
+
+    <string name="upload_product">ಉತ್ಪನ್ನ ಅಪ್ಲೋಡ್</string>
+
+    <string name="add_to_cart">ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ</string>
+
+    <string name="search_products">ಉತ್ಪನ್ನಗಳನ್ನು ಹುಡುಕಿ</string>
+
+</resources>
